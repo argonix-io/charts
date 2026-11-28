@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "api": {
-    "version": "0.8.29"
+    "version": "0.8.30"
   },
   "sensor": {
     "version": "0.8.5"
