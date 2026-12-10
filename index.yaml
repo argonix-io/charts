@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   argonix-api:
   - apiVersion: v2
+    appVersion: 0.8.37
+    created: "2026-12-10T13:31:32.28128+01:00"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.4.1
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.6.2
+    description: Argonix - AI-powered monitoring, testing & incident management platform
+    digest: 3e336011a1f3c17d858517d41b082bcbc39edb87241e36ddefca76d69a47308b
+    name: argonix-api
+    type: application
+    urls:
+    - https://charts.argonix.io/argonix-api-0.8.37.tgz
+    version: 0.8.37
+  - apiVersion: v2
     appVersion: 0.8.36
     created: "2026-12-05T10:26:12.780116401Z"
     dependencies:
@@ -3628,4 +3647,4 @@ entries:
     urls:
     - https://charts.argonix.io/argonix-sensor-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-05T10:26:10.576868443Z"
+generated: "2026-12-10T13:31:32.270242+01:00"
