@@ -2,8 +2,27 @@ apiVersion: v1
 entries:
   argonix-api:
   - apiVersion: v2
+    appVersion: 0.8.41
+    created: "2026-12-13T13:07:46.467509141Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.4.1
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.6.2
+    description: Argonix - AI-powered monitoring, testing & incident management platform
+    digest: edfec4d259f3fe9a512e046d8dd977e256c44d79758afc498280de9656a04281
+    name: argonix-api
+    type: application
+    urls:
+    - https://charts.argonix.io/argonix-api-0.8.41.tgz
+    version: 0.8.41
+  - apiVersion: v2
     appVersion: 0.8.40
-    created: "2026-12-13T12:50:17.601689514Z"
+    created: "2026-12-13T13:07:46.450764311Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -22,7 +41,7 @@ entries:
     version: 0.8.40
   - apiVersion: v2
     appVersion: 0.8.39
-    created: "2026-12-13T12:50:17.576620714Z"
+    created: "2026-12-13T13:07:46.418383055Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -41,7 +60,7 @@ entries:
     version: 0.8.39
   - apiVersion: v2
     appVersion: 0.8.38
-    created: "2026-12-13T12:50:17.565605458Z"
+    created: "2026-12-13T13:07:46.402078485Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -60,7 +79,7 @@ entries:
     version: 0.8.38
   - apiVersion: v2
     appVersion: 0.8.37
-    created: "2026-12-13T12:50:17.553618071Z"
+    created: "2026-12-13T13:07:46.381945409Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -79,7 +98,7 @@ entries:
     version: 0.8.37
   - apiVersion: v2
     appVersion: 0.8.36
-    created: "2026-12-13T12:50:17.540775365Z"
+    created: "2026-12-13T13:07:46.36720449Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -98,7 +117,7 @@ entries:
     version: 0.8.36
   - apiVersion: v2
     appVersion: 0.8.35
-    created: "2026-12-13T12:50:17.528962779Z"
+    created: "2026-12-13T13:07:46.348916518Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -117,7 +136,7 @@ entries:
     version: 0.8.35
   - apiVersion: v2
     appVersion: 0.8.34
-    created: "2026-12-13T12:50:17.515945863Z"
+    created: "2026-12-13T13:07:46.333122208Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -136,7 +155,7 @@ entries:
     version: 0.8.34
   - apiVersion: v2
     appVersion: 0.8.33
-    created: "2026-12-13T12:50:17.50488368Z"
+    created: "2026-12-13T13:07:46.317241029Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -155,7 +174,7 @@ entries:
     version: 0.8.33
   - apiVersion: v2
     appVersion: 0.8.32
-    created: "2026-12-13T12:50:17.492672023Z"
+    created: "2026-12-13T13:07:46.299253959Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -174,7 +193,7 @@ entries:
     version: 0.8.32
   - apiVersion: v2
     appVersion: 0.8.31
-    created: "2026-12-13T12:50:17.479657761Z"
+    created: "2026-12-13T13:07:46.281517586Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -193,7 +212,7 @@ entries:
     version: 0.8.31
   - apiVersion: v2
     appVersion: 0.8.30
-    created: "2026-12-13T12:50:17.467836814Z"
+    created: "2026-12-13T13:07:46.264451375Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -212,7 +231,7 @@ entries:
     version: 0.8.30
   - apiVersion: v2
     appVersion: 0.8.29
-    created: "2026-12-13T12:50:17.443358041Z"
+    created: "2026-12-13T13:07:46.233426702Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -231,7 +250,7 @@ entries:
     version: 0.8.29
   - apiVersion: v2
     appVersion: 0.8.28
-    created: "2026-12-13T12:50:17.431535569Z"
+    created: "2026-12-13T13:07:46.217023257Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -250,7 +269,7 @@ entries:
     version: 0.8.28
   - apiVersion: v2
     appVersion: 0.8.27
-    created: "2026-12-13T12:50:17.418558946Z"
+    created: "2026-12-13T13:07:46.198715941Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -269,7 +288,7 @@ entries:
     version: 0.8.27
   - apiVersion: v2
     appVersion: 0.8.26
-    created: "2026-12-13T12:50:17.407397241Z"
+    created: "2026-12-13T13:07:46.179406341Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -288,7 +307,7 @@ entries:
     version: 0.8.26
   - apiVersion: v2
     appVersion: 0.8.25
-    created: "2026-12-13T12:50:17.395423914Z"
+    created: "2026-12-13T13:07:46.162937465Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -307,7 +326,7 @@ entries:
     version: 0.8.25
   - apiVersion: v2
     appVersion: 0.8.24
-    created: "2026-12-13T12:50:17.382364394Z"
+    created: "2026-12-13T13:07:46.14525243Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -326,7 +345,7 @@ entries:
     version: 0.8.24
   - apiVersion: v2
     appVersion: 0.8.23
-    created: "2026-12-13T12:50:17.370919752Z"
+    created: "2026-12-13T13:07:46.130284455Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -345,7 +364,7 @@ entries:
     version: 0.8.23
   - apiVersion: v2
     appVersion: 0.8.22
-    created: "2026-12-13T12:50:17.35791209Z"
+    created: "2026-12-13T13:07:46.113454081Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -364,7 +383,7 @@ entries:
     version: 0.8.22
   - apiVersion: v2
     appVersion: 0.8.21
-    created: "2026-12-13T12:50:17.346839021Z"
+    created: "2026-12-13T13:07:46.097558186Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -383,7 +402,7 @@ entries:
     version: 0.8.21
   - apiVersion: v2
     appVersion: 0.8.20
-    created: "2026-12-13T12:50:17.334757517Z"
+    created: "2026-12-13T13:07:46.079843184Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -402,7 +421,7 @@ entries:
     version: 0.8.20
   - apiVersion: v2
     appVersion: 0.8.19
-    created: "2026-12-13T12:50:17.321760033Z"
+    created: "2026-12-13T13:07:46.063643129Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -421,7 +440,7 @@ entries:
     version: 0.8.19
   - apiVersion: v2
     appVersion: 0.8.18
-    created: "2026-12-13T12:50:17.310548242Z"
+    created: "2026-12-13T13:07:46.046215813Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -440,7 +459,7 @@ entries:
     version: 0.8.18
   - apiVersion: v2
     appVersion: 0.8.17
-    created: "2026-12-13T12:50:17.298810739Z"
+    created: "2026-12-13T13:07:46.030924535Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -459,7 +478,7 @@ entries:
     version: 0.8.17
   - apiVersion: v2
     appVersion: 0.8.16
-    created: "2026-12-13T12:50:17.285954791Z"
+    created: "2026-12-13T13:07:46.013213418Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -478,7 +497,7 @@ entries:
     version: 0.8.16
   - apiVersion: v2
     appVersion: 0.8.14
-    created: "2026-12-13T12:50:17.274075238Z"
+    created: "2026-12-13T13:07:45.998408416Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -497,7 +516,7 @@ entries:
     version: 0.8.14
   - apiVersion: v2
     appVersion: 0.8.13
-    created: "2026-12-13T12:50:17.260703201Z"
+    created: "2026-12-13T13:07:45.97945793Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -516,7 +535,7 @@ entries:
     version: 0.8.13
   - apiVersion: v2
     appVersion: 0.8.12
-    created: "2026-12-13T12:50:17.249470661Z"
+    created: "2026-12-13T13:07:45.96335262Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -535,7 +554,7 @@ entries:
     version: 0.8.12
   - apiVersion: v2
     appVersion: 0.8.11
-    created: "2026-12-13T12:50:17.237741963Z"
+    created: "2026-12-13T13:07:45.945911621Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -554,7 +573,7 @@ entries:
     version: 0.8.11
   - apiVersion: v2
     appVersion: 0.8.10
-    created: "2026-12-13T12:50:17.225406978Z"
+    created: "2026-12-13T13:07:45.930666979Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -573,7 +592,7 @@ entries:
     version: 0.8.10
   - apiVersion: v2
     appVersion: 0.8.9
-    created: "2026-12-13T12:50:17.662076212Z"
+    created: "2026-12-13T13:07:46.553255393Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -592,7 +611,7 @@ entries:
     version: 0.8.9
   - apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-13T12:50:17.650137222Z"
+    created: "2026-12-13T13:07:46.532919479Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -611,7 +630,7 @@ entries:
     version: 0.8.8
   - apiVersion: v2
     appVersion: 0.8.7
-    created: "2026-12-13T12:50:17.637354028Z"
+    created: "2026-12-13T13:07:46.517850746Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -630,7 +649,7 @@ entries:
     version: 0.8.7
   - apiVersion: v2
     appVersion: 0.8.6
-    created: "2026-12-13T12:50:17.626242487Z"
+    created: "2026-12-13T13:07:46.502078701Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -649,7 +668,7 @@ entries:
     version: 0.8.6
   - apiVersion: v2
     appVersion: 0.8.5
-    created: "2026-12-13T12:50:17.614295237Z"
+    created: "2026-12-13T13:07:46.482282795Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -668,7 +687,7 @@ entries:
     version: 0.8.5
   - apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-13T12:50:17.589497099Z"
+    created: "2026-12-13T13:07:46.432843263Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -687,7 +706,7 @@ entries:
     version: 0.8.4
   - apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-12-13T12:50:17.454423338Z"
+    created: "2026-12-13T13:07:46.248358379Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -706,7 +725,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-12-13T12:50:17.214199317Z"
+    created: "2026-12-13T13:07:45.912737895Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -725,7 +744,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-13T12:50:17.20265071Z"
+    created: "2026-12-13T13:07:45.898094428Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -744,7 +763,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.7.9
-    created: "2026-12-13T12:50:17.190420244Z"
+    created: "2026-12-13T13:07:45.880247058Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -763,7 +782,7 @@ entries:
     version: 0.7.9
   - apiVersion: v2
     appVersion: 0.7.8
-    created: "2026-12-13T12:50:17.179555047Z"
+    created: "2026-12-13T13:07:45.864395203Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -782,7 +801,7 @@ entries:
     version: 0.7.8
   - apiVersion: v2
     appVersion: 0.7.6
-    created: "2026-12-13T12:50:17.168227645Z"
+    created: "2026-12-13T13:07:45.84841663Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -801,7 +820,7 @@ entries:
     version: 0.7.6
   - apiVersion: v2
     appVersion: 0.7.5
-    created: "2026-12-13T12:50:17.155579532Z"
+    created: "2026-12-13T13:07:45.834057971Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -820,7 +839,7 @@ entries:
     version: 0.7.5
   - apiVersion: v2
     appVersion: 0.7.4
-    created: "2026-12-13T12:50:17.144089614Z"
+    created: "2026-12-13T13:07:45.817703378Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -839,7 +858,7 @@ entries:
     version: 0.7.4
   - apiVersion: v2
     appVersion: 0.7.3
-    created: "2026-12-13T12:50:17.132330397Z"
+    created: "2026-12-13T13:07:45.802439623Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -858,7 +877,7 @@ entries:
     version: 0.7.3
   - apiVersion: v2
     appVersion: 0.7.2
-    created: "2026-12-13T12:50:17.12069122Z"
+    created: "2026-12-13T13:07:45.786183463Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -877,7 +896,7 @@ entries:
     version: 0.7.2
   - apiVersion: v2
     appVersion: 0.7.1
-    created: "2026-12-13T12:50:17.109784991Z"
+    created: "2026-12-13T13:07:45.768533452Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -896,7 +915,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-13T12:50:17.098267178Z"
+    created: "2026-12-13T13:07:45.753594519Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -915,7 +934,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.9
-    created: "2026-12-13T12:50:17.086379108Z"
+    created: "2026-12-13T13:07:45.738919933Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -934,7 +953,7 @@ entries:
     version: 0.6.9
   - apiVersion: v2
     appVersion: 0.6.8
-    created: "2026-12-13T12:50:17.075544949Z"
+    created: "2026-12-13T13:07:45.722384973Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -953,7 +972,7 @@ entries:
     version: 0.6.8
   - apiVersion: v2
     appVersion: 0.6.7
-    created: "2026-12-13T12:50:17.064480321Z"
+    created: "2026-12-13T13:07:45.707453383Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -972,7 +991,7 @@ entries:
     version: 0.6.7
   - apiVersion: v2
     appVersion: 0.6.6
-    created: "2026-12-13T12:50:17.052327912Z"
+    created: "2026-12-13T13:07:45.692862113Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -991,7 +1010,7 @@ entries:
     version: 0.6.6
   - apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-13T12:50:17.041736543Z"
+    created: "2026-12-13T13:07:45.67400048Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1010,7 +1029,7 @@ entries:
     version: 0.6.5
   - apiVersion: v2
     appVersion: 0.6.4
-    created: "2026-12-13T12:50:17.030837116Z"
+    created: "2026-12-13T13:07:45.658881102Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1029,7 +1048,7 @@ entries:
     version: 0.6.4
   - apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-13T12:50:17.018510544Z"
+    created: "2026-12-13T13:07:45.64479896Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1048,7 +1067,7 @@ entries:
     version: 0.6.3
   - apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-13T12:50:17.007769402Z"
+    created: "2026-12-13T13:07:45.629058631Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1067,7 +1086,7 @@ entries:
     version: 0.6.2
   - apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-13T12:50:16.996571883Z"
+    created: "2026-12-13T13:07:45.614189552Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1086,7 +1105,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-13T12:50:16.984526195Z"
+    created: "2026-12-13T13:07:45.599888722Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1105,7 +1124,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.9
-    created: "2026-12-13T12:50:16.97412343Z"
+    created: "2026-12-13T13:07:45.582873506Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1124,7 +1143,7 @@ entries:
     version: 0.5.9
   - apiVersion: v2
     appVersion: 0.5.8
-    created: "2026-12-13T12:50:16.963094054Z"
+    created: "2026-12-13T13:07:45.566028728Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1143,7 +1162,7 @@ entries:
     version: 0.5.8
   - apiVersion: v2
     appVersion: 0.5.6
-    created: "2026-12-13T12:50:16.950692621Z"
+    created: "2026-12-13T13:07:45.551735482Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1162,7 +1181,7 @@ entries:
     version: 0.5.6
   - apiVersion: v2
     appVersion: 0.5.5
-    created: "2026-12-13T12:50:16.940286331Z"
+    created: "2026-12-13T13:07:45.537220662Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1181,7 +1200,7 @@ entries:
     version: 0.5.5
   - apiVersion: v2
     appVersion: 0.5.4
-    created: "2026-12-13T12:50:16.929363836Z"
+    created: "2026-12-13T13:07:45.51927669Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1200,7 +1219,7 @@ entries:
     version: 0.5.4
   - apiVersion: v2
     appVersion: 0.5.3
-    created: "2026-12-13T12:50:16.917272242Z"
+    created: "2026-12-13T13:07:45.504773402Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1219,7 +1238,7 @@ entries:
     version: 0.5.3
   - apiVersion: v2
     appVersion: 0.5.2
-    created: "2026-12-13T12:50:16.906758898Z"
+    created: "2026-12-13T13:07:45.490641449Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1238,7 +1257,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-13T12:50:16.895883863Z"
+    created: "2026-12-13T13:07:45.473158979Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1257,7 +1276,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T12:50:16.88413043Z"
+    created: "2026-12-13T13:07:45.456756756Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1276,7 +1295,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.873562103Z"
+    created: "2026-12-13T13:07:45.442777867Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1295,7 +1314,7 @@ entries:
     version: 0.4.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.862866273Z"
+    created: "2026-12-13T13:07:45.426512622Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1314,7 +1333,7 @@ entries:
     version: 0.4.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.851594827Z"
+    created: "2026-12-13T13:07:45.41303607Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1333,7 +1352,7 @@ entries:
     version: 0.4.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.839845832Z"
+    created: "2026-12-13T13:07:45.399097344Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1352,7 +1371,7 @@ entries:
     version: 0.4.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.829134984Z"
+    created: "2026-12-13T13:07:45.382270069Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1371,7 +1390,7 @@ entries:
     version: 0.4.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.818317545Z"
+    created: "2026-12-13T13:07:45.365954239Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1390,7 +1409,7 @@ entries:
     version: 0.4.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.806456096Z"
+    created: "2026-12-13T13:07:45.351540438Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1409,7 +1428,7 @@ entries:
     version: 0.4.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.795745324Z"
+    created: "2026-12-13T13:07:45.337399424Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1428,7 +1447,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.785203229Z"
+    created: "2026-12-13T13:07:45.322992586Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1447,7 +1466,7 @@ entries:
     version: 0.3.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.774317969Z"
+    created: "2026-12-13T13:07:45.306742209Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1466,7 +1485,7 @@ entries:
     version: 0.3.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.763030555Z"
+    created: "2026-12-13T13:07:45.292793284Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1485,7 +1504,7 @@ entries:
     version: 0.3.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.750792679Z"
+    created: "2026-12-13T13:07:45.27574088Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1504,7 +1523,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.740276488Z"
+    created: "2026-12-13T13:07:45.25866459Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1523,7 +1542,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.729352692Z"
+    created: "2026-12-13T13:07:45.244647689Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1542,7 +1561,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.717119776Z"
+    created: "2026-12-13T13:07:45.222134862Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1561,7 +1580,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.70660529Z"
+    created: "2026-12-13T13:07:45.190989685Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1580,7 +1599,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.69581585Z"
+    created: "2026-12-13T13:07:45.15576852Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1599,7 +1618,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.683686234Z"
+    created: "2026-12-13T13:07:45.134442638Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1618,7 +1637,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.673191131Z"
+    created: "2026-12-13T13:07:45.120593842Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1637,7 +1656,7 @@ entries:
     version: 0.2.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.662379986Z"
+    created: "2026-12-13T13:07:45.106888563Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1656,7 +1675,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.650236574Z"
+    created: "2026-12-13T13:07:45.092581571Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1675,7 +1694,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.639804258Z"
+    created: "2026-12-13T13:07:45.074107833Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1694,7 +1713,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.629073982Z"
+    created: "2026-12-13T13:07:45.058953548Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1713,7 +1732,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.617136508Z"
+    created: "2026-12-13T13:07:45.044414954Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1732,7 +1751,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.606799111Z"
+    created: "2026-12-13T13:07:45.028492727Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1751,7 +1770,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.595519548Z"
+    created: "2026-12-13T13:07:45.0107203Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1770,7 +1789,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.583485495Z"
+    created: "2026-12-13T13:07:44.996916237Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1789,7 +1808,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.533206645Z"
+    created: "2026-12-13T13:07:44.928003191Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1808,7 +1827,7 @@ entries:
     version: 0.1.56
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.522380307Z"
+    created: "2026-12-13T13:07:44.912443599Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1827,7 +1846,7 @@ entries:
     version: 0.1.55
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.510433758Z"
+    created: "2026-12-13T13:07:44.898368312Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1846,7 +1865,7 @@ entries:
     version: 0.1.54
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.497178029Z"
+    created: "2026-12-13T13:07:44.882323226Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1865,7 +1884,7 @@ entries:
     version: 0.1.53
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.484099246Z"
+    created: "2026-12-13T13:07:44.868581249Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1884,7 +1903,7 @@ entries:
     version: 0.1.52
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.467240152Z"
+    created: "2026-12-13T13:07:44.853985658Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1903,7 +1922,7 @@ entries:
     version: 0.1.51
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.450054586Z"
+    created: "2026-12-13T13:07:44.838821567Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1922,7 +1941,7 @@ entries:
     version: 0.1.50
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.420047975Z"
+    created: "2026-12-13T13:07:44.811986714Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1941,7 +1960,7 @@ entries:
     version: 0.1.49
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.409232987Z"
+    created: "2026-12-13T13:07:44.797854917Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1960,7 +1979,7 @@ entries:
     version: 0.1.48
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.39924201Z"
+    created: "2026-12-13T13:07:44.780814934Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1979,7 +1998,7 @@ entries:
     version: 0.1.47
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.388260942Z"
+    created: "2026-12-13T13:07:44.766552516Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1998,7 +2017,7 @@ entries:
     version: 0.1.46
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.377581213Z"
+    created: "2026-12-13T13:07:44.752710714Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2017,7 +2036,7 @@ entries:
     version: 0.1.43
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.367643091Z"
+    created: "2026-12-13T13:07:44.738458565Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2036,7 +2055,7 @@ entries:
     version: 0.1.42
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.357327479Z"
+    created: "2026-12-13T13:07:44.722678564Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2055,7 +2074,7 @@ entries:
     version: 0.1.41
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.346083519Z"
+    created: "2026-12-13T13:07:44.709393379Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2074,7 +2093,7 @@ entries:
     version: 0.1.40
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.326910811Z"
+    created: "2026-12-13T13:07:44.67914836Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2093,7 +2112,7 @@ entries:
     version: 0.1.39
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.316725206Z"
+    created: "2026-12-13T13:07:44.663951597Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2112,7 +2131,7 @@ entries:
     version: 0.1.38
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.305851206Z"
+    created: "2026-12-13T13:07:44.650009166Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2131,7 +2150,7 @@ entries:
     version: 0.1.37
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.295663403Z"
+    created: "2026-12-13T13:07:44.636368339Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2150,7 +2169,7 @@ entries:
     version: 0.1.36
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.285721066Z"
+    created: "2026-12-13T13:07:44.622760132Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2169,7 +2188,7 @@ entries:
     version: 0.1.35
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.275549817Z"
+    created: "2026-12-13T13:07:44.607306688Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2188,7 +2207,7 @@ entries:
     version: 0.1.34
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.264213245Z"
+    created: "2026-12-13T13:07:44.594382647Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2207,7 +2226,7 @@ entries:
     version: 0.1.33
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.254648319Z"
+    created: "2026-12-13T13:07:44.577647905Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2226,7 +2245,7 @@ entries:
     version: 0.1.32
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.244657091Z"
+    created: "2026-12-13T13:07:44.563839735Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2245,7 +2264,7 @@ entries:
     version: 0.1.31
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.234668289Z"
+    created: "2026-12-13T13:07:44.548316935Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2264,7 +2283,7 @@ entries:
     version: 0.1.30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.214521872Z"
+    created: "2026-12-13T13:07:44.521263853Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2283,7 +2302,7 @@ entries:
     version: 0.1.29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.204379545Z"
+    created: "2026-12-13T13:07:44.5081343Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2302,7 +2321,7 @@ entries:
     version: 0.1.28
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.194587519Z"
+    created: "2026-12-13T13:07:44.494404033Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2321,7 +2340,7 @@ entries:
     version: 0.1.27
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.184502169Z"
+    created: "2026-12-13T13:07:44.476716451Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2340,7 +2359,7 @@ entries:
     version: 0.1.26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.173827061Z"
+    created: "2026-12-13T13:07:44.463990733Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2359,7 +2378,7 @@ entries:
     version: 0.1.25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.163171466Z"
+    created: "2026-12-13T13:07:44.451286202Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2378,7 +2397,7 @@ entries:
     version: 0.1.24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.148420797Z"
+    created: "2026-12-13T13:07:44.437905096Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2397,7 +2416,7 @@ entries:
     version: 0.1.23
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.130091739Z"
+    created: "2026-12-13T13:07:44.422493693Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2416,7 +2435,7 @@ entries:
     version: 0.1.22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.115546812Z"
+    created: "2026-12-13T13:07:44.409678335Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2435,7 +2454,7 @@ entries:
     version: 0.1.21
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.105434786Z"
+    created: "2026-12-13T13:07:44.39629034Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2454,7 +2473,7 @@ entries:
     version: 0.1.20
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.085867Z"
+    created: "2026-12-13T13:07:44.365751254Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2473,7 +2492,7 @@ entries:
     version: 0.1.19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.0754891Z"
+    created: "2026-12-13T13:07:44.352250565Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2492,7 +2511,7 @@ entries:
     version: 0.1.18
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.065397503Z"
+    created: "2026-12-13T13:07:44.338862789Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2511,7 +2530,7 @@ entries:
     version: 0.1.17
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.056054599Z"
+    created: "2026-12-13T13:07:44.323437211Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2530,7 +2549,7 @@ entries:
     version: 0.1.16
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.046760929Z"
+    created: "2026-12-13T13:07:44.310797399Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2549,7 +2568,7 @@ entries:
     version: 0.1.15
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.036304376Z"
+    created: "2026-12-13T13:07:44.297574601Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2568,7 +2587,7 @@ entries:
     version: 0.1.14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.026435329Z"
+    created: "2026-12-13T13:07:44.281679487Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2587,7 +2606,7 @@ entries:
     version: 0.1.13
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.01522142Z"
+    created: "2026-12-13T13:07:44.26658317Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2606,7 +2625,7 @@ entries:
     version: 0.1.12
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.006013046Z"
+    created: "2026-12-13T13:07:44.254102316Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2625,7 +2644,7 @@ entries:
     version: 0.1.11
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:15.996597923Z"
+    created: "2026-12-13T13:07:44.241398346Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2644,7 +2663,7 @@ entries:
     version: 0.1.10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.57318829Z"
+    created: "2026-12-13T13:07:44.98043774Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2663,7 +2682,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.563296481Z"
+    created: "2026-12-13T13:07:44.965475546Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2682,7 +2701,7 @@ entries:
     version: 0.1.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.552384164Z"
+    created: "2026-12-13T13:07:44.953360867Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2701,7 +2720,7 @@ entries:
     version: 0.1.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.543011253Z"
+    created: "2026-12-13T13:07:44.940774336Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2720,7 +2739,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.430989501Z"
+    created: "2026-12-13T13:07:44.825379898Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2739,7 +2758,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.336405655Z"
+    created: "2026-12-13T13:07:44.695779028Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2758,7 +2777,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.224209904Z"
+    created: "2026-12-13T13:07:44.535515593Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2777,7 +2796,7 @@ entries:
     version: 0.1.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:16.095653311Z"
+    created: "2026-12-13T13:07:44.380575942Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2796,7 +2815,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:15.98669864Z"
+    created: "2026-12-13T13:07:44.228011483Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2815,7 +2834,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T12:50:15.975924583Z"
+    created: "2026-12-13T13:07:44.212349473Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -2835,7 +2854,7 @@ entries:
   argonix-crd:
   - apiVersion: v2
     appVersion: 0.1.22
-    created: "2026-12-13T12:50:17.666830398Z"
+    created: "2026-12-13T13:07:46.557876007Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: 23f16e990189c5c4efa47dd148a321a59b8937cc6ae79c1b58af50cfd036dc09
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2856,7 +2875,7 @@ entries:
     version: 0.1.22
   - apiVersion: v2
     appVersion: 0.1.20
-    created: "2026-12-13T12:50:17.665440152Z"
+    created: "2026-12-13T13:07:46.556822331Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: c291a77aba44ed39ce56f3567102146a496f04c8da7cd3cfa53678d9e22f9322
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2877,7 +2896,7 @@ entries:
     version: 0.1.20
   - apiVersion: v2
     appVersion: 0.1.14
-    created: "2026-12-13T12:50:17.664111881Z"
+    created: "2026-12-13T13:07:46.556080807Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: 10d148ab1ee3a8d3d3f5a88dc9519ed61d7052b2b838bf7512c7258c83f4e583
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2898,7 +2917,7 @@ entries:
     version: 0.1.14
   - apiVersion: v2
     appVersion: 0.1.13
-    created: "2026-12-13T12:50:17.663739626Z"
+    created: "2026-12-13T13:07:46.555533786Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: 8c7fb6afe7b7bb57c5884610c7f8e7aca089ebf9db3c609a95badec55a286881
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2919,7 +2938,7 @@ entries:
     version: 0.1.13
   - apiVersion: v2
     appVersion: 0.1.12
-    created: "2026-12-13T12:50:17.663330537Z"
+    created: "2026-12-13T13:07:46.554976435Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: d30a4f0aa7ef6c4baed36db8381aa34b9d98a9be6cf5a85afae9589545b6ebdc
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2940,7 +2959,7 @@ entries:
     version: 0.1.12
   - apiVersion: v2
     appVersion: 0.1.11
-    created: "2026-12-13T12:50:17.662954282Z"
+    created: "2026-12-13T13:07:46.554440104Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: cf56071d7fa385d500d7ae5a8e6279ed07e02d98bf29578d597ad74ccfe1eb0c
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2961,7 +2980,7 @@ entries:
     version: 0.1.11
   - apiVersion: v2
     appVersion: 0.1.10
-    created: "2026-12-13T12:50:17.662564825Z"
+    created: "2026-12-13T13:07:46.55384856Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: ed898dad23be3b24816041b57b1e6c7292088368c47359b606e61a60ec46e613
     home: https://github.com/argonix-io/kubernetes-crd
@@ -2982,7 +3001,7 @@ entries:
     version: 0.1.10
   - apiVersion: v2
     appVersion: 0.1.9
-    created: "2026-12-13T12:50:17.667911633Z"
+    created: "2026-12-13T13:07:46.559652673Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: bc451e74580c7a96193cee34d9f219041fbd4a8cb7e61acf01911cff3a098b5a
     home: https://github.com/argonix-io/kubernetes-crd
@@ -3003,7 +3022,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: 0.1.6
-    created: "2026-12-13T12:50:17.667568217Z"
+    created: "2026-12-13T13:07:46.559057812Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: 0caf66a18684326d322a1841b53fefdcc649e6e67e625476e939fbaca34beca1
     home: https://github.com/argonix-io/kubernetes-crd
@@ -3024,7 +3043,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-13T12:50:17.667196801Z"
+    created: "2026-12-13T13:07:46.558487158Z"
     description: A Helm chart for the Argonix Kubernetes CRD controller
     digest: 52da75a39ff1caabd7c83ac05283bababb24df9e01df1431f21c4067f6fe2b16
     home: https://github.com/argonix-io/kubernetes-crd
@@ -3046,7 +3065,7 @@ entries:
   argonix-sensor:
   - apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-13T12:50:17.818002962Z"
+    created: "2026-12-13T13:07:46.760634757Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3061,7 +3080,7 @@ entries:
     version: 0.8.8
   - apiVersion: v2
     appVersion: 0.8.7
-    created: "2026-12-13T12:50:17.815122912Z"
+    created: "2026-12-13T13:07:46.754943154Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3076,7 +3095,7 @@ entries:
     version: 0.8.7
   - apiVersion: v2
     appVersion: 0.8.6
-    created: "2026-12-13T12:50:17.810758932Z"
+    created: "2026-12-13T13:07:46.751393229Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3091,7 +3110,7 @@ entries:
     version: 0.8.6
   - apiVersion: v2
     appVersion: 0.8.5
-    created: "2026-12-13T12:50:17.807918797Z"
+    created: "2026-12-13T13:07:46.745713877Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3106,7 +3125,7 @@ entries:
     version: 0.8.5
   - apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-13T12:50:17.803218776Z"
+    created: "2026-12-13T13:07:46.742253098Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3121,7 +3140,7 @@ entries:
     version: 0.8.4
   - apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-12-13T12:50:17.800407271Z"
+    created: "2026-12-13T13:07:46.736561378Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3136,7 +3155,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 0.8.2
-    created: "2026-12-13T12:50:17.796039395Z"
+    created: "2026-12-13T13:07:46.733056897Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3151,7 +3170,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-12-13T12:50:17.793168211Z"
+    created: "2026-12-13T13:07:46.727259345Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3166,7 +3185,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-13T12:50:17.788819085Z"
+    created: "2026-12-13T13:07:46.723771525Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3181,7 +3200,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.7.10
-    created: "2026-12-13T12:50:17.757778015Z"
+    created: "2026-12-13T13:07:46.678764549Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3196,7 +3215,7 @@ entries:
     version: 0.7.10
   - apiVersion: v2
     appVersion: 0.7.9
-    created: "2026-12-13T12:50:17.78601529Z"
+    created: "2026-12-13T13:07:46.718054357Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3211,7 +3230,7 @@ entries:
     version: 0.7.9
   - apiVersion: v2
     appVersion: 0.7.8
-    created: "2026-12-13T12:50:17.781672453Z"
+    created: "2026-12-13T13:07:46.714667987Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3226,7 +3245,7 @@ entries:
     version: 0.7.8
   - apiVersion: v2
     appVersion: 0.7.7
-    created: "2026-12-13T12:50:17.778882669Z"
+    created: "2026-12-13T13:07:46.708867351Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3241,7 +3260,7 @@ entries:
     version: 0.7.7
   - apiVersion: v2
     appVersion: 0.7.6
-    created: "2026-12-13T12:50:17.774478979Z"
+    created: "2026-12-13T13:07:46.705457908Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3256,7 +3275,7 @@ entries:
     version: 0.7.6
   - apiVersion: v2
     appVersion: 0.7.5
-    created: "2026-12-13T12:50:17.771752463Z"
+    created: "2026-12-13T13:07:46.699723615Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3271,7 +3290,7 @@ entries:
     version: 0.7.5
   - apiVersion: v2
     appVersion: 0.7.4
-    created: "2026-12-13T12:50:17.767435389Z"
+    created: "2026-12-13T13:07:46.696384203Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3286,7 +3305,7 @@ entries:
     version: 0.7.4
   - apiVersion: v2
     appVersion: 0.7.3
-    created: "2026-12-13T12:50:17.764751826Z"
+    created: "2026-12-13T13:07:46.689527125Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3301,7 +3320,7 @@ entries:
     version: 0.7.3
   - apiVersion: v2
     appVersion: 0.7.2
-    created: "2026-12-13T12:50:17.760397788Z"
+    created: "2026-12-13T13:07:46.684413942Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3316,7 +3335,7 @@ entries:
     version: 0.7.2
   - apiVersion: v2
     appVersion: 0.7.1
-    created: "2026-12-13T12:50:17.753410009Z"
+    created: "2026-12-13T13:07:46.675262974Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3331,7 +3350,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-13T12:50:17.750777617Z"
+    created: "2026-12-13T13:07:46.669553057Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3346,7 +3365,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.9
-    created: "2026-12-13T12:50:17.74666174Z"
+    created: "2026-12-13T13:07:46.66631332Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3361,7 +3380,7 @@ entries:
     version: 0.6.9
   - apiVersion: v2
     appVersion: 0.6.8
-    created: "2026-12-13T12:50:17.744079662Z"
+    created: "2026-12-13T13:07:46.660672012Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3376,7 +3395,7 @@ entries:
     version: 0.6.8
   - apiVersion: v2
     appVersion: 0.6.7
-    created: "2026-12-13T12:50:17.739896692Z"
+    created: "2026-12-13T13:07:46.657553431Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3391,7 +3410,7 @@ entries:
     version: 0.6.7
   - apiVersion: v2
     appVersion: 0.6.6
-    created: "2026-12-13T12:50:17.73729327Z"
+    created: "2026-12-13T13:07:46.65208882Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3406,7 +3425,7 @@ entries:
     version: 0.6.6
   - apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-13T12:50:17.73326656Z"
+    created: "2026-12-13T13:07:46.648931578Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3421,7 +3440,7 @@ entries:
     version: 0.6.5
   - apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-13T12:50:17.730524651Z"
+    created: "2026-12-13T13:07:46.643636387Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3436,7 +3455,7 @@ entries:
     version: 0.6.2
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-13T12:50:17.726772126Z"
+    created: "2026-12-13T13:07:46.64052987Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3451,7 +3470,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-13T12:50:17.724041188Z"
+    created: "2026-12-13T13:07:46.636131198Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3466,7 +3485,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.3
-    created: "2026-12-13T12:50:17.720411521Z"
+    created: "2026-12-13T13:07:46.632502748Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3481,7 +3500,7 @@ entries:
     version: 0.5.3
   - apiVersion: v2
     appVersion: 0.5.2
-    created: "2026-12-13T12:50:17.717712165Z"
+    created: "2026-12-13T13:07:46.628612195Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3496,7 +3515,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-13T12:50:17.714105739Z"
+    created: "2026-12-13T13:07:46.623964683Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3511,7 +3530,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T12:50:17.711305301Z"
+    created: "2026-12-13T13:07:46.620104647Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3526,7 +3545,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.2.1
-    created: "2026-12-13T12:50:17.707699391Z"
+    created: "2026-12-13T13:07:46.615646647Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3541,7 +3560,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-13T12:50:17.7050116Z"
+    created: "2026-12-13T13:07:46.612662778Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3556,7 +3575,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-13T12:50:17.701416812Z"
+    created: "2026-12-13T13:07:46.607228007Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3571,7 +3590,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 0.1.7
-    created: "2026-12-13T12:50:17.698797764Z"
+    created: "2026-12-13T13:07:46.604274234Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3586,7 +3605,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: 0.1.6
-    created: "2026-12-13T12:50:17.695278107Z"
+    created: "2026-12-13T13:07:46.599789314Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3601,7 +3620,7 @@ entries:
     version: 0.1.8
   - apiVersion: v2
     appVersion: 0.1.5
-    created: "2026-12-13T12:50:17.69267597Z"
+    created: "2026-12-13T13:07:46.596200764Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3616,7 +3635,7 @@ entries:
     version: 0.1.7
   - apiVersion: v2
     appVersion: 0.1.4
-    created: "2026-12-13T12:50:17.689143584Z"
+    created: "2026-12-13T13:07:46.592114129Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3631,7 +3650,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-13T12:50:17.686790466Z"
+    created: "2026-12-13T13:07:46.586799759Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3646,7 +3665,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-13T12:50:17.682849466Z"
+    created: "2026-12-13T13:07:46.5811573Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3661,7 +3680,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-13T12:50:17.680398147Z"
+    created: "2026-12-13T13:07:46.576163157Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3676,7 +3695,7 @@ entries:
     version: 0.1.3
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-13T12:50:17.676289428Z"
+    created: "2026-12-13T13:07:46.572527934Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3691,7 +3710,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-13T12:50:17.674019512Z"
+    created: "2026-12-13T13:07:46.568000044Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3706,7 +3725,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-13T12:50:17.670085136Z"
+    created: "2026-12-13T13:07:46.565122523Z"
     dependencies:
     - condition: tetragon.enabled
       name: tetragon
@@ -3719,4 +3738,4 @@ entries:
     urls:
     - https://charts.argonix.io/argonix-sensor-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-13T12:50:15.965593491Z"
+generated: "2026-12-13T13:07:44.198190377Z"
