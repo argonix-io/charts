@@ -1,6 +1,37 @@
 apiVersion: v1
 entries:
   argonix-api:
+  - annotations:
+      artifacthub.io/images: |
+        - name: argonix-api
+          image: ghcr.io/argonix-io/argonix-api:0.8.65
+        - name: argonix-api-frontend
+          image: ghcr.io/argonix-io/argonix-api-frontend:0.8.65
+        - name: argonix-api-inference
+          image: ghcr.io/argonix-io/argonix-api-inference:0.8.65
+        - name: argonix-api-landing
+          image: ghcr.io/argonix-io/argonix-api-landing:0.8.65
+        - name: argonix-api-scanner
+          image: ghcr.io/argonix-io/argonix-api-scanner:0.8.65
+    apiVersion: v2
+    appVersion: 0.8.65
+    created: "2026-12-19T16:19:51.386653525Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.4.1
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.6.2
+    description: Argonix - AI-powered monitoring, testing & incident management platform
+    digest: b7702596d647ee651632bf4a3329d11a79a05bd9e72c7eb3864f9f7fc82fdebd
+    name: argonix-api
+    type: application
+    urls:
+    - https://charts.argonix.io/argonix-api-0.8.65.tgz
+    version: 0.8.65
   - apiVersion: v2
     appVersion: 0.8.64
     created: "2026-12-19T09:43:44.269561346Z"
@@ -4235,4 +4266,4 @@ entries:
     urls:
     - https://charts.argonix.io/argonix-sensor-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-19T14:19:52.609583162Z"
+generated: "2026-12-19T16:19:51.367855761Z"
