@@ -3682,6 +3682,29 @@ entries:
   - annotations:
       artifacthub.io/images: |
         - name: argonix-api-sensor
+          image: ghcr.io/argonix-io/argonix-api-sensor:0.8.17
+        - name: argonix-api-tetragon
+          image: ghcr.io/argonix-io/argonix-api-tetragon:0.8.17
+        - name: argonix-api-image-exporter
+          image: ghcr.io/argonix-io/argonix-api-image-exporter:0.8.17
+    apiVersion: v2
+    appVersion: 0.8.17
+    created: "2026-12-25T16:51:47.737398273Z"
+    dependencies:
+    - condition: tetragon.enabled
+      name: tetragon
+      repository: https://helm.cilium.io/
+      version: 1.7.0
+    description: Provider-neutral Argonix runtime network sensor powered by Tetragon
+    digest: b416ef0757204233bd5fe5ab80c6d722781c55122a14af7089fd377205fbb82d
+    name: argonix-sensor
+    type: application
+    urls:
+    - https://charts.argonix.io/argonix-sensor-0.8.17.tgz
+    version: 0.8.17
+  - annotations:
+      artifacthub.io/images: |
+        - name: argonix-api-sensor
           image: ghcr.io/argonix-io/argonix-api-sensor:0.8.16
         - name: argonix-api-tetragon
           image: ghcr.io/argonix-io/argonix-api-tetragon:0.8.16
@@ -4452,4 +4475,4 @@ entries:
     urls:
     - https://charts.argonix.io/argonix-sensor-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T09:03:08.324833912Z"
+generated: "2026-12-25T16:51:47.732787594Z"
